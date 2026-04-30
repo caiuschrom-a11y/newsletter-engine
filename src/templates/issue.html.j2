@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>{{ config.name }}</title></head>
+<body style="font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 640px; margin: 0 auto; padding: 24px;">
+
+<h1 style="font-size: 24px; margin-bottom: 4px;">{{ config.name }}</h1>
+<p style="color: #666; margin-top: 0;">{{ config.tagline }}</p>
+
+<hr style="margin: 24px 0; border: none; border-top: 1px solid #ddd;">
+
+{% for it in items %}
+<div style="margin-bottom: 28px;">
+  <h3 style="margin: 0;">
+    <a href="{{ it.link }}" style="color: #111; text-decoration: none;">{{ it.title }}</a>
+  </h3>
+  <p style="color: #888; font-size: 13px; margin: 4px 0;">{{ it.source }} · {{ it.date }}</p>
+  <p style="margin: 8px 0 0;">{{ it.blurb }}</p>
+</div>
+{% endfor %}
+
+{% if config.sponsorship_html %}
+<hr style="margin: 32px 0; border: none; border-top: 1px solid #ddd;">
+<div style="background: #f7f7f7; padding: 16px; border-radius: 6px;">
+  <small style="color: #888;">SPONSORED</small>
+  {{ config.sponsorship_html|safe }}
+</div>
+{% endif %}
+
+<hr style="margin: 32px 0; border: none; border-top: 1px solid #ddd;">
+<p style="color: #aaa; font-size: 12px;">
+  You're receiving this because you subscribed to {{ config.name }}.
+  <a href="*|UNSUB|*" style="color: #aaa;">Unsubscribe</a>.
+</p>
+
+</body></html>

@@ -1,0 +1,23 @@
+{{ config.name }}
+{{ config.tagline }}
+
+{{ "=" * 50 }}
+
+{% for it in items %}
+{{ it.title }}
+({{ it.source }} · {{ it.date }})
+
+{{ it.blurb }}
+
+→ {{ it.link }}
+
+{{ "-" * 50 }}
+{% endfor %}
+
+{% if config.sponsorship_html %}
+[ SPONSORED ]
+{{ config.sponsorship_html | striptags }}
+{% endif %}
+
+You're receiving this because you subscribed to {{ config.name }}.
+Unsubscribe: *|UNSUB|*

@@ -1,0 +1,24 @@
+name: ag-tech daily
+tagline: Yesterday in agricultural technology, summarized in 5 min.
+
+style: |
+  Terse, factual, US-business reader. Skip hype. Lead with the number
+  or the name. Avoid em-dashes; use periods. No marketing voice.
+
+feeds:
+  - url: https://www.agriculture.com/feed
+    name: Agriculture.com
+  - url: https://www.agdaily.com/feed/
+    name: AGDaily
+  - url: https://www.precisionag.com/feed/
+    name: PrecisionAg
+  - url: https://www.modernfarmer.com/feed/
+    name: Modern Farmer
+  - url: https://feeds.feedburner.com/freshplaza
+    name: FreshPlaza
+
+items_per_issue: 8
+hours_window: 24
+
+# Optional sponsorship slot — sell this for $200-2000 per issue at 1k-5k subscribers
+sponsorship_html: null

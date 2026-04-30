@@ -1,0 +1,30 @@
+[project]
+name = "newsletter-engine"
+version = "0.1.0"
+description = "RSS aggregator + Qwen summarizer + Substack/Beehiiv publisher. Run a 7-day-a-week niche newsletter on autopilot. Sponsorship slots ready."
+requires-python = ">=3.11"
+dependencies = [
+    "feedparser>=6.0.11",
+    "httpx>=0.27.0",
+    "openai>=1.55.0",
+    "pydantic>=2.9.0",
+    "click>=8.1.0",
+    "tenacity>=9.0.0",
+    "pyyaml>=6.0.0",
+    "python-dateutil>=2.9.0",
+    "jinja2>=3.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+newsletter = "src.cli:cli"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
